@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "time": "15:40",
   "type": "close",
   "type_label": "updated",
-  "index": 5284.58,
-  "ma50": 5796.63,
-  "disparity": 91.17,
-  "change": 63.41,
-  "change_pct": 1.21,
-  "prev_disparity": 89.63,
+  "index": 5347.61,
+  "ma50": 5769.28,
+  "disparity": 92.69,
+  "change": 63.03,
+  "change_pct": 1.19,
+  "prev_disparity": 91.17,
   "zone": "cooldown",
   "zone_label": "과열 해소 (Panic Selling 자제)",
   "note": "정규장 마감 종가 기준 확정값입니다.",
-  "updated_at": "2026-12-01T15:40:00+09:00"
+  "updated_at": "2026-12-02T15:40:00+09:00"
 }
